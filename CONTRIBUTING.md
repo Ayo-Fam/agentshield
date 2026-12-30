@@ -125,3 +125,7 @@ Only set `auto: true` if the fix is safe to apply without human review.
 ## License
 
 By contributing, you agree that your contributions will be licensed under the MIT License.
+
+## Local verification
+
+See [E.D.I.T.H. checks](docs/EDITH.md) for local setup and pull request verification.
